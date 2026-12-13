@@ -1,0 +1,16 @@
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 772, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/connection.py", line 38, in get_or_create_client
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 104, in __init__
+ConnectionRefusedError: [Errno 111] Connection refused
+test_empty (test_task_scheduler.TestMaxHeap.test_empty) ... ok
+test_insert_after_extract (test_task_scheduler.TestMaxHeap.test_insert_after_extract) ... ok
+test_one_item (test_task_scheduler.TestMaxHeap.test_one_item) ... ok
+test_priority_order (test_task_scheduler.TestMaxHeap.test_priority_order) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.000s
+
+OK
