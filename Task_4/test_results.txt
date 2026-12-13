@@ -1,0 +1,10 @@
+test_different_lengths (test_word_ladder.TestWordLadder.test_different_lengths) ... ok
+test_finds_shortest_path (test_word_ladder.TestWordLadder.test_finds_shortest_path) ... ok
+test_no_path (test_word_ladder.TestWordLadder.test_no_path) ... ok
+test_one_letter_apart (test_word_ladder.TestWordLadder.test_one_letter_apart) ... ok
+test_start_equals_target (test_word_ladder.TestWordLadder.test_start_equals_target) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.000s
+
+OK
